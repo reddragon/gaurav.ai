@@ -66,22 +66,29 @@ h2 {
   margin-left: auto;
 }
 
+.profile-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
 .profile-text {
-  padding: 2.5%;
-  width: 63%;
-  vertical-align: middle;
+  flex: 1 1 63%;
 }
 
 .profile-photo {
-  padding: 2.5%;
-  width: 37%;
-  max-width: 37%;
-  vertical-align: middle;
+  flex: 0 0 240px;
+  text-align: center;
 }
 
 .profile-photo img {
-  width: 100%;
-  max-width: 240px;
+  width: 220px;
+  height: 220px;
+  max-width: 100%;
   object-fit: cover;
   border-radius: 50%;
   display: block;
@@ -116,9 +123,14 @@ h2 {
 }
 
 @media only screen and (max-width: 640px) {
+  .profile-row {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
   .profile-text,
   .profile-photo {
-    display: block;
+    flex: 1 1 auto;
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
