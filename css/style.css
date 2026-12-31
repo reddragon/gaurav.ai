@@ -1,93 +1,127 @@
+/* Jon Barron's academic website template style (https://jonbarron.info/) */
+
 a {
-	text-decoration: none;
-	color: #0a64cc;
+  color: #1772d0;
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: #f09228;
+  text-decoration: none;
+}
+
+body,
+td,
+th,
+tr,
+p,
+a {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 16px;
 }
 
 body {
-	font-family: "Gill Sans Light", Avenir, Arial, Helvetica, sans-serif;
-	font-size: 18px;
-  margin: 3% 20% 3% 20%;
-  color: #313233;
+  background-color: #ffffff;
+  color: #333333;
+  margin: 0;
+  padding: 0;
 }
 
-@media only screen and (max-device-width: 480px) {
-  body {
-    margin: 3% 5% 3% 5%;
-  }
+strong {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 16px;
 }
 
-hr {
-    margin-top: 1.5em;
-    margin-bottom: 1.5em;
-    border-width: 0.6px;
+h2 {
+  margin: 0;
+  font-weight: normal;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 22px;
+  color: #1e4e8c;
 }
 
-img {
-	padding: 0px 5px 0px 0px;
+.name {
+  padding-top: 20px;
+  margin: 0;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 32px;
+  color: #1e4e8c;
 }
 
-.big-font {
-  font-size: 30px;
+.papertitle {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333333;
 }
 
-.medium-font {
-  font-size: 20px;
+.page-table {
+  width: 100%;
+  max-width: 800px;
+  border: 0;
+  border-spacing: 0;
+  border-collapse: separate;
+  margin-right: auto;
+  margin-left: auto;
 }
 
-.circular {
+.profile-text {
+  padding: 2.5%;
+  width: 63%;
+  vertical-align: middle;
+}
+
+.profile-photo {
+  padding: 2.5%;
+  width: 37%;
+  max-width: 37%;
+  vertical-align: middle;
+}
+
+.profile-photo img {
+  width: 100%;
+  max-width: 240px;
+  object-fit: cover;
   border-radius: 50%;
+  display: block;
+  margin: 0 auto;
 }
 
-.pg {
-	margin: 40px 220px 40px 220px;
+.section-cell {
+  padding: 16px 20px;
+  width: 100%;
+  vertical-align: middle;
 }
 
-.pgtitle {
-	font-size: 30px;
-	padding: 1px 1px 2px 1px;
+.entry-table {
+  width: 100%;
+  border: 0;
+  border-spacing: 0 10px;
+  border-collapse: separate;
+  margin-right: auto;
+  margin-left: auto;
 }
 
-.pgnav {
-	margin: 0 auto;
-	padding: 5px 0px 2px 0px;
+.entry-cell {
+  padding: 4px 20px;
+  width: 100%;
+  vertical-align: middle;
 }
 
-.pgnav ul {
-	margin: 0;
-	padding: 0 0 0 0;
-	list-style: none;
+.footer-text {
+  text-align: right;
+  font-size: small;
+  color: #666666;
 }
 
-.pgnav li {
-	float: left;
-	padding: 0px 10px 0 0;
-}
-
-.pgnav a {
-	font-size: 14px;
-}
-
-.pgcontent {
-	padding: 30px 1px 1px 1px;
-}
-
-.sectitle {
-	font-size: 18px;
-	border-bottom: 1px solid #E5E5E6;
-	padding: 1px 1px 2px 1px;
-}
-
-.sectext {
-	padding: 8px 0px 30px 0px;
-	line-height: 150%;
-}
-
-ul.plain-list {
-	list-style: none;
-	padding: 0px 0px 0px 20px;
-}
-
-
-ol.plain-list {
-	padding: 0px 0px 0px 20px;
+@media only screen and (max-width: 640px) {
+  .profile-text,
+  .profile-photo {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
 }
