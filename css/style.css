@@ -96,7 +96,7 @@ h2 {
 }
 
 .section-cell {
-  padding: 16px 20px;
+  padding: 20px 20px;
   width: 100%;
   vertical-align: middle;
 }
@@ -111,15 +111,50 @@ h2 {
 }
 
 .entry-cell {
-  padding: 4px 20px;
+  padding: 6px 20px;
   width: 100%;
   vertical-align: middle;
+}
+
+.paper-thumb {
+  padding: 8px 16px 8px 20px;
+  width: 160px;
+  vertical-align: middle;
+}
+
+.paper-thumb img {
+  width: 150px;
+  max-width: 100%;
+  display: block;
+  border: 1px solid #d8d8d8;
+  border-radius: 3px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18), 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.paper-info {
+  padding: 8px 20px 8px 4px;
+  vertical-align: middle;
+}
+
+.paperdesc {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #444444;
 }
 
 .footer-text {
   text-align: right;
   font-size: small;
   color: #666666;
+}
+
+hr.section-divider {
+  border: 0;
+  height: 1px;
+  width: 80%;
+  background-color: #e2e6ec;
+  margin: 18px auto;
 }
 
 @media only screen and (max-width: 640px) {
@@ -135,5 +170,17 @@ h2 {
     max-width: 100%;
     box-sizing: border-box;
     text-align: center;
+  }
+
+  .paper-thumb,
+  .paper-info {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 20px;
+  }
+
+  .paper-thumb img {
+    margin: 0 auto;
   }
 }
