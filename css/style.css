@@ -49,6 +49,10 @@ h2 {
   color: #1e4e8c;
 }
 
+.name:hover {
+  color: #f09228;
+}
+
 .papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 16px;
@@ -94,6 +98,22 @@ h2 {
   display: block;
   margin: 0 auto;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.26), 0 2px 5px rgba(0, 0, 0, 0.17);
+}
+
+.profile-photo img:hover {
+  animation: gentle-bounce 0.6s ease;
+}
+
+@keyframes gentle-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-16px);
+  }
+  70% {
+    transform: translateY(-6px);
+  }
 }
 
 .section-cell {
