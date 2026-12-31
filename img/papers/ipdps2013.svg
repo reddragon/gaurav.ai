@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="194" viewBox="0 0 150 194">
+  <rect width="150" height="194" fill="#ffffff"/>
+  <rect x="0" y="0" width="150" height="4" fill="#1e4e8c"/>
+  <text x="75" y="34" font-family="Lato, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e4e8c" text-anchor="middle">IPDPS 2013</text>
+  <rect x="18" y="48" width="114" height="3" rx="1.5" fill="#d0d6e0"/>
+  <rect x="26" y="56" width="98" height="3" rx="1.5" fill="#d0d6e0"/>
+  <rect x="18" y="74" width="114" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="81" width="108" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="88" width="112" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="95" width="96" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="108" width="53" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="79" y="108" width="53" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="115" width="53" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="79" y="115" width="49" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="122" width="48" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="79" y="122" width="53" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="129" width="53" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="79" y="129" width="46" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="136" width="44" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="79" y="136" width="53" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="150" width="53" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="79" y="150" width="53" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="157" width="50" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="79" y="157" width="45" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="164" width="53" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="79" y="164" width="50" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="18" y="171" width="38" height="2" rx="1" fill="#e6e9ee"/>
+  <rect x="79" y="171" width="41" height="2" rx="1" fill="#e6e9ee"/>
+</svg>
